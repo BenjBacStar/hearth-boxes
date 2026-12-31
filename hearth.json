@@ -1,0 +1,29 @@
+{
+ "highest": 248,
+ "releases": [
+  {
+   "version": "1.2.3",
+   "code": 248,
+   "url": "hearth-tv-1.2.3.apk",
+   "sha256": "935a1cdf9b796b0618a668e6bff88885ab32f7bab8cee8abcd86cb708e980a05",
+   "size": 11288420,
+   "notes": "New scenes for New Year, Valentine\u2019s Day and Thanksgiving, with a midnight countdown. A new TV now sets itself up with two short questions, and this box remembers every TV it has met.",
+   "minSdk": 33,
+   "to": [
+    "2EATX4V6"
+   ]
+  },
+  {
+   "version": "1.2.2",
+   "code": 247,
+   "url": "hearth-tv-1.2.2.apk",
+   "sha256": "a32a777c9299ec24c0f84e94b331f2466bed145077f5ea52bb53c1c10d1eb869",
+   "size": 10489542,
+   "notes": "For a TV with a receiver or soundbar: Settings, TV, Picture and Sound, Sound system shows how to change its volume with this remote, one question at a time.",
+   "minSdk": 33,
+   "to": [
+    "2EATX4V6"
+   ]
+  }
+ ]
+}
