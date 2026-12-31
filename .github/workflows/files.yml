@@ -1,0 +1,38 @@
+name: Files
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  files:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: |
+          git clone -q --depth 1 "https://github.com/$GH_REPO" here && cd here
+          for f in hearth-tv-*.apk; do
+            [ -f "$f" ] || continue
+            v="${f#hearth-tv-}"; v="v${v%.apk}"
+            gh release view "$v" > /dev/null 2>&1 || gh release create "$v" "$f" --title "$v" --notes "" --target "$GITHUB_SHA"
+          done
+          jq -r '.releases[] | [.version, (.to // [])[]] | @tsv' hearth.json | while read -r v codes; do  # what boxes fetch once a day
+            there="$(gh release view "v$v" --json assets --jq '.assets[].name')" || continue
+            for f in running trouble $(for c in $codes; do echo "running-$c" "trouble-$c"; done); do
+              echo "$there" | grep -qx "$f.txt" || { echo "$f" > "$f.txt"; gh release upload "v$v" "$f.txt"; }
+            done
+          done
+          if git clone -q --depth 1 -b map "https://github.com/$GH_REPO" ../map 2> /dev/null; then  # the guide's map, sent in parts
+            m="$(cat ../map/name)"
+            gh release view "$m" > /dev/null 2>&1 || {
+              cat ../map/part-* > hearth-area-map.pack
+              echo "$(cat ../map/sha256)  hearth-area-map.pack" | sha256sum -c - && gh release create "$m" hearth-area-map.pack --title "$m" --notes "Map data © OpenStreetMap contributors, ODbL 1.0" --target "$GITHUB_SHA"
+            }
+          fi
+          gh release list --limit 100 --json tagName --jq '.[].tagName' | while read -r v; do
+            case "$v" in map-*) [ "$v" = "${m:-$v}" ] || gh release delete "$v" --cleanup-tag --yes; continue;; esac
+            [ -f "hearth-tv-${v#v}.apk" ] || gh release delete "$v" --cleanup-tag --yes
+          done
