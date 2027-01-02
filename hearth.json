@@ -1,0 +1,186 @@
+{
+ "highest": 262,
+ "releases": [
+  {
+   "version": "1.2.17",
+   "code": 262,
+   "url": "https://github.com/BenjBacStar/hearth-boxes/releases/download/v1.2.17/hearth-tv-1.2.17.apk",
+   "sha256": "8fdb3f271b91b4206af2ce776fcb547f035011a49748a8883c82877c3b107fe7",
+   "size": 38553861,
+   "notes": "Voice hears you better while a show plays, and softens the show while it listens. The microphone button now calls HEARTH instead of Google. TV Setup explains how to get the large volume display.",
+   "minSdk": 33,
+   "to": [
+    "2EATX4V6"
+   ]
+  },
+  {
+   "version": "1.2.16",
+   "code": 261,
+   "url": "https://github.com/BenjBacStar/hearth-boxes/releases/download/v1.2.16/hearth-tv-1.2.16.apk",
+   "sha256": "1b49cf3b3e5d0a7c34bfaaec79f8fb52cbec15f6a11a0e69f2fae4ad7ab6491d",
+   "size": 38549765,
+   "notes": "Voice no longer reacts to shows: while something plays, only its full name directly followed by a command counts. Weather is clearer, with units everywhere, and Star lets you choose what you see. Up to six apps fit whole in the first row.",
+   "minSdk": 33,
+   "to": [
+    "2EATX4V6"
+   ]
+  },
+  {
+   "version": "1.2.15",
+   "code": 260,
+   "url": "https://github.com/BenjBacStar/hearth-boxes/releases/download/v1.2.15/hearth-tv-1.2.15.apk",
+   "sha256": "d7ce474ae30d4c72cdeb3ae1583c17a91282b0265bb05b67e93ee918588ae450",
+   "size": 38857262,
+   "notes": "A Juneteenth theme: freedom stars, hibiscus and ribbons on golden cloth. It comes by itself from June 16 to 20, and you can choose it any time under Theme. Also from today: any TV works without setup, voice with a name you choose (Settings, More Settings, Voice), and rows you add by pressing Down under your apps.",
+   "minSdk": 33,
+   "to": [
+    "2EATX4V6"
+   ]
+  },
+  {
+   "version": "1.2.14",
+   "code": 259,
+   "url": "https://github.com/BenjBacStar/hearth-boxes/releases/download/v1.2.14/hearth-tv-1.2.14.apk",
+   "sha256": "8ef0be5f197862e1bac981970b15bc6839f4e84a09eb0caaf1098f0c6911085c",
+   "size": 38545669,
+   "notes": "Plug the box into any TV and it is ready: no questions, and a Yamaha on the home network is found by itself. Also new: voice from across the room with a name you choose (Settings, More Settings, Voice), a weather line that says what comes in the next 12 hours, and rows you add by pressing Down under your apps.",
+   "minSdk": 33,
+   "to": [
+    "2EATX4V6"
+   ]
+  },
+  {
+   "version": "1.2.13",
+   "code": 258,
+   "url": "https://github.com/BenjBacStar/hearth-boxes/releases/download/v1.2.13/hearth-tv-1.2.13.apk",
+   "sha256": "998d951af0f709b4bd0f86c323a0e3bf06b61f91ff88e15e92b4b0ae9cf474f0",
+   "size": 38545669,
+   "notes": "Voice, if you want it: say \u201cHey Leo, open the weather\u201d from across the room, with any name you like. It works on the box alone and keeps nothing. Switch it on under Settings, More Settings, Voice. The weather line counts down to rain, snow or clearing. Press Down under your apps to add a row; rows need no names.",
+   "minSdk": 33,
+   "to": [
+    "2EATX4V6"
+   ]
+  },
+  {
+   "version": "1.2.12",
+   "code": 257,
+   "url": "https://github.com/BenjBacStar/hearth-boxes/releases/download/v1.2.12/hearth-tv-1.2.12.apk",
+   "sha256": "703a67c9c960b86fcd5337d3337f0c6ca2055107b3ac3047af7fd08556318989",
+   "size": 31917819,
+   "notes": "Weather has pages of its own: press Up to the temperature, or open Weather among the apps. Now, the next 48 hours, 10 days, a moving radar map and official warnings. The volume shows large on the right. With a Yamaha on the home network, the normal volume buttons and Mute can change it: Settings, More Settings, TV Setup, Sound system.",
+   "minSdk": 33,
+   "to": [
+    "2EATX4V6"
+   ]
+  },
+  {
+   "version": "1.2.11",
+   "code": 256,
+   "url": "https://github.com/BenjBacStar/hearth-boxes/releases/download/v1.2.11/hearth-tv-1.2.11.apk",
+   "sha256": "5ca5f79dca03481db655e1984fbf933ca109352b977b273b1f18aab0216eaf87",
+   "size": 31893243,
+   "notes": "The map in the guide has a satellite view: press Star to switch. Hold OK to zoom out, now as far as whole states. Private notes stand under Layout and Scoreboard, for every profile. The scoreboard says when the next game starts while nothing is on. If the Wi-Fi drops and comes back, you stay where you were.",
+   "minSdk": 33,
+   "to": [
+    "2EATX4V6"
+   ]
+  },
+  {
+   "version": "1.2.10",
+   "code": 255,
+   "url": "https://github.com/BenjBacStar/hearth-boxes/releases/download/v1.2.10/hearth-tv-1.2.10.apk",
+   "sha256": "006e338b40c04cebbfd1cfd8c11e3bc7057141e8709536a2b7e368173493a3db",
+   "size": 27055743,
+   "notes": "Scores look like the game page now: badges, names, records and the score, large and side by side. Every app shows its own logo. The arrows move the map like a small stick, and a sharper map comes by itself. Settings is one short list with everything else under More Settings. The selection takes its color from your picture.",
+   "minSdk": 33,
+   "to": [
+    "2EATX4V6"
+   ]
+  },
+  {
+   "version": "1.2.9",
+   "code": 254,
+   "url": "https://github.com/BenjBacStar/hearth-boxes/releases/download/v1.2.9/hearth-tv-1.2.9.apk",
+   "sha256": "4156c5188333bbf66ea5ae67ee6a07d72eae845c70518348cd92dbd3482923a4",
+   "size": 26902809,
+   "notes": "Hold Back anywhere to see where you are and get home. Open a game and it fills the screen. After a minute the apps step back and leave the picture. Beside the date you see when your team plays. Guest, Kids and Grandparents are one press under People. Settings fits on one screen, and the map in the guide glides.",
+   "minSdk": 33,
+   "to": [
+    "2EATX4V6"
+   ]
+  },
+  {
+   "version": "1.2.8",
+   "code": 253,
+   "url": "https://github.com/BenjBacStar/hearth-boxes/releases/download/v1.2.8/hearth-tv-1.2.8.apk",
+   "sha256": "4d78500236e81d9a5f0a2b69ef522d94369625e71c79f4dff9b1b48d50c51382",
+   "size": 26898713,
+   "notes": "Open a game and it fills the screen: teams, records, score and where to watch. After a minute the apps step back and leave the picture. Beside the date you see when your team plays. Guest, Kids and Grandparents are one press under People. Settings fits on one screen, and the map in the guide glides.",
+   "minSdk": 33,
+   "to": [
+    "2EATX4V6"
+   ]
+  },
+  {
+   "version": "1.2.7",
+   "code": 252,
+   "url": "https://github.com/BenjBacStar/hearth-boxes/releases/download/v1.2.7/hearth-tv-1.2.7.apk",
+   "sha256": "9e4d43e1424ab313a8fdd1663160a8ba96ba371ba353c4b443d8f5b2729dd03d",
+   "size": 26894617,
+   "notes": "Search, More and Settings are small icons now, so your apps stand out. Settings fits on one screen, with the rest under More Settings. The guide opens with a few clear choices, and its map glides while you hold an arrow, stops right on places and shows their names.",
+   "minSdk": 33,
+   "to": [
+    "2EATX4V6"
+   ]
+  },
+  {
+   "version": "1.2.6",
+   "code": 251,
+   "url": "https://github.com/BenjBacStar/hearth-boxes/releases/download/v1.2.6/hearth-tv-1.2.6.apk",
+   "sha256": "a4ab57bda5dcea2c811b873b76dbd4f98a96dc9c177f71008e605266d862e1c3",
+   "size": 26894617,
+   "notes": "New Year, Lounge, Christmas, Halloween, Thanksgiving and Independence Day each have real pictures, their own lettering and their own app bar. The champagne sparkles, the cigar smokes, and midnight is counted down. Four layouts for the welcome and the clock are under Personalize.",
+   "minSdk": 33,
+   "to": [
+    "2EATX4V6"
+   ]
+  },
+  {
+   "version": "1.2.5",
+   "code": 250,
+   "url": "https://github.com/BenjBacStar/hearth-boxes/releases/download/v1.2.5/hearth-tv-1.2.5.apk",
+   "sha256": "52b2dbf4de816f4971bebef79e544853ba05f64fea38ebf28d73b5ab4ff1e481",
+   "size": 10271917,
+   "notes": "The scoreboard leads with your teams, counts down the last hour before a game, shows the next UFC nights and can hide scores until you ask. Private notes can now be written from a phone. Every holiday has a new look. Once a day the box signals that it runs; Settings, About, has the switch.",
+   "minSdk": 33,
+   "to": [
+    "2EATX4V6"
+   ]
+  },
+  {
+   "version": "1.2.3",
+   "code": 248,
+   "url": "https://github.com/BenjBacStar/hearth-boxes/releases/download/v1.2.3/hearth-tv-1.2.3.apk",
+   "sha256": "935a1cdf9b796b0618a668e6bff88885ab32f7bab8cee8abcd86cb708e980a05",
+   "size": 11288420,
+   "notes": "New scenes for New Year, Valentine\u2019s Day and Thanksgiving, with a midnight countdown. A new TV now sets itself up with two short questions, and this box remembers every TV it has met.",
+   "minSdk": 33,
+   "to": [
+    "2EATX4V6"
+   ]
+  },
+  {
+   "version": "1.2.2",
+   "code": 247,
+   "url": "https://github.com/BenjBacStar/hearth-boxes/releases/download/v1.2.2/hearth-tv-1.2.2.apk",
+   "sha256": "a32a777c9299ec24c0f84e94b331f2466bed145077f5ea52bb53c1c10d1eb869",
+   "size": 10489542,
+   "notes": "For a TV with a receiver or soundbar: Settings, TV, Picture and Sound, Sound system shows how to change its volume with this remote, one question at a time.",
+   "minSdk": 33,
+   "to": [
+    "2EATX4V6"
+   ]
+  }
+ ],
+ "signals": "https://github.com/BenjBacStar/hearth-boxes/releases/download/"
+}
